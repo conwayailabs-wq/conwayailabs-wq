@@ -4,10 +4,11 @@
 
 ![How the Conway Quantum Lock Works](./conway_quantum_lock_how_it_works.gif)
 
-[![Portal](https://img.shields.io/badge/Live_Portal-conwayagent.net-14F195?style=for-the-badge)](https://conwayagent.net)
-[![npm](https://img.shields.io/npm/v/plugin-conway-x402?style=for-the-badge&color=9945FF)](https://www.npmjs.com/package/plugin-conway-x402)
-[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24842495-38BDF8?style=for-the-badge)](https://zenodo.org/records/24842495)
-[![X](https://img.shields.io/badge/@Conway__IA-Follow-000000?style=for-the-badge&logo=x)](https://x.com/Conway_IA)
+**[Live Portal](https://conwayagent.net)** &middot;
+**[npm `plugin-conway-x402@1.2.0`](https://www.npmjs.com/package/plugin-conway-x402)** &middot;
+**[Public CBOM](https://github.com/conwayailabs-wq/conway-01/blob/main/docs/CRYPTOGRAPHY_CBOM.md)** &middot;
+**[Zenodo Paper](https://zenodo.org/records/24842495)** &middot;
+**[X (@Conway_IA)](https://x.com/Conway_IA)**
 
 </div>
 
@@ -20,14 +21,18 @@
 
 ### Technology Stack & Cryptographic Standards
 
-![Python](https://img.shields.io/badge/Python_3.14-FastAPI-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-fips203_%2F_fips204-000000?style=flat-square&logo=rust)
-![TypeScript](https://img.shields.io/badge/TypeScript-ESM-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PQC](https://img.shields.io/badge/NIST_PQC-ML--KEM--768_%2B_ML--DSA--65-38BDF8?style=flat-square)
-![Hash](https://img.shields.io/badge/Pure_Hash-WOTS%2B--SHA3--256-A855F7?style=flat-square)
-![Solana](https://img.shields.io/badge/Solana-Token--2022_%2B_Metaplex_Core-14F195?style=flat-square&logo=solana&logoColor=black)
-![Lightning](https://img.shields.io/badge/Lightning-LN--SAT_HTLC-F7931A?style=flat-square&logo=bitcoin&logoColor=white)
-![Monero](https://img.shields.io/badge/Monero-RandomX_P2Pool-FF6600?style=flat-square&logo=monero&logoColor=white)
+<p>
+  <kbd>Python 3.14 · FastAPI</kbd>
+  <kbd>Rust · fips203 / fips204</kbd>
+  <kbd>TypeScript · @noble/post-quantum</kbd>
+  <kbd>NIST ML-KEM-768</kbd>
+  <kbd>NIST ML-DSA-65</kbd>
+  <kbd>WOTS+-SHA3-256</kbd>
+  <kbd>AES-256-GCM · X25519MLKEM768</kbd>
+  <kbd>Solana Token-2022 · Metaplex Core</kbd>
+  <kbd>Bitcoin Lightning · 2 SAT</kbd>
+  <kbd>Monero RandomX · P2Pool</kbd>
+</p>
 
 - **Post-Quantum & Security:** NIST FIPS 202 (`SHA3-256`, `SHAKE-256`), FIPS 203 (`ML-KEM-768`), FIPS 204 (`ML-DSA-65`), `WOTS+-SHA3-256`, `X25519`, `AES-256-GCM`, `X25519MLKEM768` TLS edge, `Ed25519` — documented in [`docs/CRYPTOGRAPHY_CBOM.md`](https://github.com/conwayailabs-wq/conway-01/blob/main/docs/CRYPTOGRAPHY_CBOM.md)
 - **Settlement & Discovery:** HTTP `x402 V2`, Solana `ExactSvmScheme` & `Jupiter Lock`, Bitcoin Lightning (`2 SAT` HTLC), Monero `P2Pool Mini`, ElizaOS, Google `A2A`, `llms.txt`
