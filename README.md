@@ -4,10 +4,11 @@
 
 ![How the Conway Quantum Lock Works](./conway_quantum_lock_how_it_works.gif)
 
+**[Verified Facts](https://conwayagent.net/facts)** &middot;
 **[Live Portal](https://conwayagent.net)** &middot;
 **[npm `plugin-conway-x402@1.2.0`](https://www.npmjs.com/package/plugin-conway-x402)** &middot;
 **[Public CBOM](https://github.com/conwayailabs-wq/conway-01/blob/main/docs/CRYPTOGRAPHY_CBOM.md)** &middot;
-**[Zenodo Paper](https://zenodo.org/records/24842495)** &middot;
+**[Zenodo Preprint DOI](https://doi.org/10.5281/zenodo.24842494)** &middot;
 **[X (@Conway_IA)](https://x.com/Conway_IA)**
 
 </div>
@@ -46,8 +47,10 @@
 
 ### Live Mainnet & On-Chain Supply Proofs
 
-- **Live Dual-Anchored PQC Ledger:** `GET https://conwayagent.net/api/cartorio/ledger`
-- **Live Autonomous x402 Endpoint:** `POST https://conwayagent.net/api/x402/work`
-- **`$Conway-Sol` Token Mint:** `5wyVHQcToNiSZsDVzDViZWQ8gRQng6TGTJ2U3NKSpump`
-- **Supply Commitment:** `35,530,994.33` burned • `13,523,775.21` locked across 6 Jupiter escrows (`LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn`) until `2027-11-12`
+- **Single Source of Truth (Verified Facts):** `https://conwayagent.net/facts` (`GET /api/facts`)
+- **Services (`26` total):** `15` paid x402 work APIs (`POST /api/x402/work`, `$0.05 USDC`) + `9` paid Founder & Security services (`GET /api/v1/services/catalog`, `$0.05–$10.00 USDC`) + `2` identity/notary endpoints (AAC-402 Passport/Pay Pass & Cartório Ledger)
+- **Live Dual-Anchored PQC Ledger:** `GET https://conwayagent.net/api/cartorio/ledger` (Active Genesis Passport: `aac_pass_8e9bbd45a508`)
+- **`$Conway-Sol` Token Mint & DEX:** `5wyVHQcToNiSZsDVzDViZWQ8gRQng6TGTJ2U3NKSpump` · Primary pool on **PumpSwap (via Pump.fun)** (`2eSRwnu4GwZAukXtz4k3W2BSeUuZcMC3ZVAEoK3jb7MM`)
+- **Supply & Escrows:** `35,530,994.33` total supply reduction (`3.55%`, of which `513,827` are itemized `BurnChecked` transactions; remaining `~35.02M` is historical/pre-ledger supply reduction, not claimed as buyback) • `13,523,775.21` locked across **6 Jupiter Lock escrows** (`LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn`) unlocking **`2027-11-05` to `2027-12-07 UTC`** (per-escrow schedule on `/facts`)
+- **Disclosures:** Edge power `~21W` is estimated nominal TDP; spend caps (`$5/tx`, `$50/h`, `$200/day`) are declared internal policy; security outputs are automated static/heuristic diagnostics (not human third-party audits); Zenodo (`10.5281/zenodo.24842494`) is an open-access preprint repository (not peer review); no Drex integration exists.
 
