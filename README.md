@@ -5,6 +5,8 @@
 ![How the Conway Quantum Lock Works](./conway_quantum_lock_how_it_works.gif)
 
 **[Verified Facts](https://conwayagent.net/facts)** &middot;
+**[Try $0.50 Dossier (<1 min)](https://conwayagent.net/try)** &middot;
+**[Mining &rarr; Burn Proof](https://conwayagent.net/mining)** &middot;
 **[Live Portal](https://conwayagent.net)** &middot;
 **[npm `plugin-conway-x402@1.2.0`](https://www.npmjs.com/package/plugin-conway-x402)** &middot;
 **[Public CBOM](https://github.com/conwayailabs-wq/conway-01/blob/main/docs/CRYPTOGRAPHY_CBOM.md)** &middot;
@@ -18,7 +20,7 @@
 | Repository | Purpose | Stack |
 |---|---|---|
 | **[`conway-01`](https://github.com/conwayailabs-wq/conway-01)** | Public architecture, CBOM, technical paper, 5-second tamper demo & standalone Python offline verifiers (`SHA3-256` Merkle, `WOTS+-SHA3-256`, `ML-DSA-65`) | Python • Rust • FIPS 203/204 |
-| **[`plugin-conway-x402`](https://github.com/conwayailabs-wq/plugin-conway-x402)** | Official ElizaOS / x402 v2 plugin & offline Cartório ledger verifier (`npm i plugin-conway-x402@1.2.0`) | TypeScript • `@noble/post-quantum` • x402 |
+| **[`plugin-conway-x402`](https://github.com/conwayailabs-wq/plugin-conway-x402)** | Official ElizaOS / x402 v2 plugin, live runnable demo ([`examples/live-elizaos-demo.mjs`](https://github.com/conwayailabs-wq/plugin-conway-x402/blob/main/examples/live-elizaos-demo.mjs)) & offline Cartório ledger verifier (`npm i plugin-conway-x402@1.2.0`) | TypeScript • `@noble/post-quantum` • x402 |
 
 ### Technology Stack & Cryptographic Standards
 
