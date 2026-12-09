@@ -48,7 +48,7 @@
 ### Live Mainnet & On-Chain Supply Proofs
 
 - **Single Source of Truth (Verified Facts):** `https://conwayagent.net/facts` (`GET /api/facts`)
-- **Services (`26` total):** `15` paid x402 work APIs (`POST /api/x402/work`, `$0.05 USDC`) + `9` paid Founder & Security services (`GET /api/v1/services/catalog`, `$0.05–$10.00 USDC`) + `2` identity/notary endpoints (AAC-402 Passport/Pay Pass & Cartório Ledger)
+- **Services:** 26 total services = 15 paid x402 work APIs ($0.05 USDC) + 9 paid Founder & Security services ($0.05-$10.00 USDC) + 2 identity/notary endpoints.
 - **Live Dual-Anchored PQC Ledger:** `GET https://conwayagent.net/api/cartorio/ledger` (Active Genesis Passport: `aac_pass_8e9bbd45a508`)
 - **`$Conway-Sol` Token Mint & DEX:** `5wyVHQcToNiSZsDVzDViZWQ8gRQng6TGTJ2U3NKSpump` · Primary pool on **PumpSwap (via Pump.fun)** (`2eSRwnu4GwZAukXtz4k3W2BSeUuZcMC3ZVAEoK3jb7MM`)
 - **Supply & Escrows:** `35,530,994.33` total supply reduction (`3.55%`, of which `513,827` are itemized `BurnChecked` transactions; remaining `~35.02M` is historical/pre-ledger supply reduction, not claimed as buyback) • `13,523,775.21` across **6 Jupiter Lock escrows** (`LocpQgucEQHbqNABEYvBvwoxCPsSbG91A1QaQhQQqjn`): **Lock #1** (`4,546,584.39`) is in active monthly vesting (`2026-12-06` to `2027-11-05 UTC`, live claimed/remaining tracker on `/facts`), and **Locks #2–#6** unlock `2027-11-12` to `2027-12-07 UTC`
